@@ -54,8 +54,25 @@ const md = [
   `<sub>Auto-generated from the GitHub API · ${external.length} merged PRs in other people's repos · updated ${new Date().toISOString().slice(0, 10)}</sub>`,
 ].join('\n');
 
-const readme = readFileSync('README.md', 'utf8');
-const re = /(<!--MERGED_PRS_START-->)[\s\S]*(<!--MERGED_PRS_END-->)/;
-if (!re.test(readme)) throw new Error('markers missing');
-writeFileSync('README.md', readme.replace(re, `$1\n${md}\n$2`));
+const user = await api(`/users/${USER}`);
+const own = (await api(`/users/${USER}/repos?per_page=100&type=owner`)).filter((r) => !r.fork);
+const langs = {};
+own.forEach((r) => r.language && (langs[r.language] = (langs[r.language] || 0) + 1));
+const topLangs = Object.entries(langs).sort((a, b) => b[1] - a[1]).slice(0, 6);
+const langTotal = topLangs.reduce((a, [, n]) => a + n, 0);
+const statsMd = [
+  `${badge('Public repos', user.public_repos, '0969da')} ${badge('Stars earned', own.reduce((a, r) => a + r.stargazers_count, 0), 'e3b341')} ${badge('Followers', user.followers, 'd2a8ff')} ${badge('Merged PRs', external.length, '8957e5')}`,
+  '',
+  '**Top languages:** ' + topLangs.map(([l, n]) => `\`${l}\` ${Math.round((n / langTotal) * 100)}%`).join(' · '),
+].join('\n');
+
+let readme = readFileSync('README.md', 'utf8');
+const swap = (name, body) => {
+  const re = new RegExp(`(<!--${name}_START-->)[\\s\\S]*(<!--${name}_END-->)`);
+  if (!re.test(readme)) throw new Error(`${name} markers missing`);
+  readme = readme.replace(re, `$1\n${body}\n$2`);
+};
+swap('MERGED_PRS', md);
+swap('GH_STATS', statsMd);
+writeFileSync('README.md', readme);
 console.log(`updated: ${external.length} external merged PRs across ${repos.size} projects`);

@@ -60,10 +60,11 @@
 
 ## 📊 GitHub stats
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=amitmishra11&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amitmishra11&theme=tokyonight&hide_border=true&layout=compact" alt="Top languages"/>
-</p>
+<!--GH_STATS_START-->
+![Public repos](https://img.shields.io/badge/Public%20repos-105-0969da?style=for-the-badge&labelColor=0d1117) ![Stars earned](https://img.shields.io/badge/Stars%20earned-2-e3b341?style=for-the-badge&labelColor=0d1117) ![Followers](https://img.shields.io/badge/Followers-19-d2a8ff?style=for-the-badge&labelColor=0d1117) ![Merged PRs](https://img.shields.io/badge/Merged%20PRs-28-8957e5?style=for-the-badge&labelColor=0d1117)
+
+**Top languages:** `JavaScript` 25% · `EJS` 25% · `Shell` 13% · `Jupyter Notebook` 13% · `Python` 13% · `Java` 13%
+<!--GH_STATS_END-->
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=amitmishra11&theme=tokyonight&hide_border=true" alt="Streak"/>
 </p>
