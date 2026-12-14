@@ -17,7 +17,7 @@ for (let page = 1; page <= 5; page++) {
   if (items.length >= j.total_count) break;
 }
 
-const external = items.filter((i) => !i.repository_url.includes(`/repos/${USER}/`) && new Date(i.closed_at).getFullYear() >= 2024);
+const external = items.filter((i) => !i.repository_url.includes(`/repos/${USER}/`));
 const repos = new Map();
 for (const i of external) {
   const name = i.repository_url.split('/repos/')[1];

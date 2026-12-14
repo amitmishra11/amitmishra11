@@ -21,7 +21,7 @@
 ## 🔀 Merged pull requests
 
 <!--MERGED_PRS_START-->
-![Merged PRs](https://img.shields.io/badge/Merged%20PRs-14-8957e5?style=for-the-badge&labelColor=0d1117) ![Projects](https://img.shields.io/badge/Projects-14-238636?style=for-the-badge&labelColor=0d1117) ![Combined stars](https://img.shields.io/badge/Combined%20stars-180k%2B-e3b341?style=for-the-badge&labelColor=0d1117)
+![Merged PRs](https://img.shields.io/badge/Merged%20PRs-28-8957e5?style=for-the-badge&labelColor=0d1117) ![Projects](https://img.shields.io/badge/Projects-25-238636?style=for-the-badge&labelColor=0d1117) ![Combined stars](https://img.shields.io/badge/Combined%20stars-182k%2B-e3b341?style=for-the-badge&labelColor=0d1117)
 
 | Project | Stars | Highlight | Merged |
 |---|---|---|---|
@@ -33,14 +33,15 @@
 | [wger-project/wger](https://github.com/wger-project/wger) | ⭐ 7.4k | [#2415](https://github.com/wger-project/wger/pull/2415) Require POST for password reset and user (de)activation | 2026-07-09 |
 | [ory/dockertest](https://github.com/ory/dockertest) | ⭐ 4.5k | [#667](https://github.com/ory/dockertest/pull/667) build: restore BuildOptions.Version for selecting the builder | 2026-10-14 |
 | [rust-lang/hashbrown](https://github.com/rust-lang/hashbrown) | ⭐ 3.0k | [#736](https://github.com/rust-lang/hashbrown/pull/736) Use wrapping arithmetic in ProbeSeq::move_next to avoid overflow | 2026-07-06 |
+| [crweiner/hacktoberfest-swag-list](https://github.com/crweiner/hacktoberfest-swag-list) | ⭐ 1.5k | [#582](https://github.com/crweiner/hacktoberfest-swag-list/pull/582) Added MindsDB to the Swag list | 2022-10-03 |
 | [secureCodeBox/secureCodeBox](https://github.com/secureCodeBox/secureCodeBox) | ⭐ 998 | [#3702](https://github.com/secureCodeBox/secureCodeBox/pull/3702) operator: make minio endpoint cluster domain configurable | 2026-06-29 |
 | [videolabs/mirrorbits](https://github.com/videolabs/mirrorbits) | ⭐ 599 | [#227](https://github.com/videolabs/mirrorbits/pull/227) rpc: fix MatchMirror substring ambiguity for exact-match names | 2026-07-10 |
 | [opencast/opencast](https://github.com/opencast/opencast) | ⭐ 513 | [#7745](https://github.com/opencast/opencast/pull/7745) Fix POST /api/playlists returning 405 without a trailing path segment | 2026-07-14 |
 | [stub42/pytz](https://github.com/stub42/pytz) | ⭐ 401 | [#142](https://github.com/stub42/pytz/pull/142) Fix OverflowError in DstTzInfo.localize for dates at datetime extremes | 2026-07-25 |
-| [Women-Coding-Community/wcc-frontend](https://github.com/Women-Coding-Community/wcc-frontend) | ⭐ 11 | [#357](https://github.com/Women-Coding-Community/wcc-frontend/pull/357) fix: add missing footer social icons | 2026-12-06 |
-| [mahibansal27/Chit-Chat](https://github.com/mahibansal27/Chit-Chat) | ⭐ 0 | [#1](https://github.com/mahibansal27/Chit-Chat/pull/1) Happy Birthday :) | 2024-05-27 |
+| [DhanushNehru/breakout-game](https://github.com/DhanushNehru/breakout-game) | ⭐ 16 | [#24](https://github.com/DhanushNehru/breakout-game/pull/24) Code_of_Conduct.md added | 2022-10-04 |
+| [boradesanket13/miss-minute](https://github.com/boradesanket13/miss-minute) | ⭐ 12 | [#15](https://github.com/boradesanket13/miss-minute/pull/15) Dark mode added with option of theme change | 2022-10-03 |
 
-<sub>Auto-generated from the GitHub API · 14 merged PRs in other people's repos · updated 2026-12-14</sub>
+<sub>Auto-generated from the GitHub API · 28 merged PRs in other people's repos · updated 2026-12-14</sub>
 <!--MERGED_PRS_END-->
 
 ## 💻 Tech stack
