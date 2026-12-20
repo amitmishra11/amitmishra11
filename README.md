@@ -36,12 +36,12 @@
 | [crweiner/hacktoberfest-swag-list](https://github.com/crweiner/hacktoberfest-swag-list) | ⭐ 1.5k | [#582](https://github.com/crweiner/hacktoberfest-swag-list/pull/582) Added MindsDB to the Swag list | 2022-10-03 |
 | [secureCodeBox/secureCodeBox](https://github.com/secureCodeBox/secureCodeBox) | ⭐ 998 | [#3702](https://github.com/secureCodeBox/secureCodeBox/pull/3702) operator: make minio endpoint cluster domain configurable | 2026-06-29 |
 | [videolabs/mirrorbits](https://github.com/videolabs/mirrorbits) | ⭐ 600 | [#227](https://github.com/videolabs/mirrorbits/pull/227) rpc: fix MatchMirror substring ambiguity for exact-match names | 2026-07-10 |
-| [opencast/opencast](https://github.com/opencast/opencast) | ⭐ 513 | [#7745](https://github.com/opencast/opencast/pull/7745) Fix POST /api/playlists returning 405 without a trailing path segment | 2026-07-14 |
+| [opencast/opencast](https://github.com/opencast/opencast) | ⭐ 514 | [#7745](https://github.com/opencast/opencast/pull/7745) Fix POST /api/playlists returning 405 without a trailing path segment | 2026-07-14 |
 | [stub42/pytz](https://github.com/stub42/pytz) | ⭐ 402 | [#142](https://github.com/stub42/pytz/pull/142) Fix OverflowError in DstTzInfo.localize for dates at datetime extremes | 2026-07-25 |
 | [DhanushNehru/breakout-game](https://github.com/DhanushNehru/breakout-game) | ⭐ 16 | [#24](https://github.com/DhanushNehru/breakout-game/pull/24) Code_of_Conduct.md added | 2022-10-04 |
 | [boradesanket13/miss-minute](https://github.com/boradesanket13/miss-minute) | ⭐ 12 | [#15](https://github.com/boradesanket13/miss-minute/pull/15) Dark mode added with option of theme change | 2022-10-03 |
 
-<sub>Auto-generated from the GitHub API · 28 merged PRs in other people's repos · updated 2026-12-19</sub>
+<sub>Auto-generated from the GitHub API · 28 merged PRs in other people's repos · updated 2026-12-20</sub>
 <!--MERGED_PRS_END-->
 
 ## 💻 Tech stack
