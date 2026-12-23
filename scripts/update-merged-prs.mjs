@@ -2,8 +2,8 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 
 const USER = 'amitmishra11';
-const MIN_STARS = 100;
-const SKIP = ['crweiner/hacktoberfest-swag-list'];
+const MIN_STARS = 0;
+const SKIP = [];
 const TOKEN = process.env.GITHUB_TOKEN;
 const H = { Accept: 'application/vnd.github+json', ...(TOKEN && { Authorization: `Bearer ${TOKEN}` }) };
 const api = async (path) => {
@@ -59,12 +59,17 @@ card('stats', 130, '', tiles.map(([n, label], i) =>
 const now = new Date();
 
 // Table of latest merged PR per project
-const table = ['| Project | Latest merged contribution | PRs |', '|---|---|:---:|',
-  ...list.slice(0, 5).map((r) => {
+const head = ['| Project | Latest merged contribution | PRs |', '|---|---|:---:|'];
+const rows = [
+  ...list.map((r) => {
     const p = [...r.prs].sort((a, b) => b.closed_at.localeCompare(a.closed_at))[0];
     return `| [${r.name}](https://github.com/${r.name}) | [${p.title.replace(/[|\[\]]/g, ' ')}](${p.html_url}) | ${r.prs.length} |`;
   }),
-  '', `<sub>Projects with ${MIN_STARS}+ stars, excluding swag lists. Updated ${now.toISOString().slice(0, 10)}.</sub>`].join('\n');
+].map((x) => x);
+const more = rows.slice(10);
+const table = [...head, ...rows.slice(0, 10),
+  ...(more.length ? ['', '<details>', `<summary>${more.length} more projects</summary>`, '', ...head, ...more, '', '</details>'] : []),
+  '', `<sub>All merged pull requests in other people\'s repositories. Updated ${now.toISOString().slice(0, 10)}.</sub>`].join('\n');
 
 const readme = readFileSync('README.md', 'utf8');
 const re = /(<!--MERGED_PRS_START-->)[\s\S]*(<!--MERGED_PRS_END-->)/;
