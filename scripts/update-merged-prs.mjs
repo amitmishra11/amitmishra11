@@ -51,50 +51,14 @@ const tiles = [
   [prs.length, 'merged pull requests'],
   [list.length, 'open-source projects'],
   [`${fmt(list.reduce((a, r) => a + r.stars, 0))}+`, 'combined stars'],
-  [new Set(list.map((r) => r.lang)).size, 'primary languages'],
 ];
 card('stats', 130, '', tiles.map(([n, label], i) =>
-  text(112 + i * 225, 68, n, 40, COLORS[i], 'font-weight="700" text-anchor="middle"') +
-  text(112 + i * 225, 100, label, 14, '#8b949e', 'text-anchor="middle"')).join(''));
-
-// Merged PRs per month, last 12 months
-const now = new Date();
-const months = Array.from({ length: 12 }, (_, i) => new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth() - 11 + i, 1)));
-const counts = months.map((m) => prs.filter((p) => p.closed_at.startsWith(m.toISOString().slice(0, 7))).length);
-const max = Math.max(1, ...counts);
-card('timeline', 280, 'Merged pull requests per month', counts.map((n, i) => {
-  const x = 40 + i * 70, h = Math.round((n / max) * 160);
-  return rect(x, 235 - h, 42, Math.max(h, 2), n ? '#58a6ff' : '#21262d') +
-    (n ? text(x + 21, 227 - h, n, 13, '#f0f6fc', 'text-anchor="middle"') : '') +
-    text(x + 21, 258, months[i].toLocaleString('en', { month: 'short', timeZone: 'UTC' }), 12, '#8b949e', 'text-anchor="middle"');
-}).join(''));
-
-// Language mix of merged PRs (donut)
-const byLang = {};
-prs.forEach((p) => (byLang[p.repo.lang] = (byLang[p.repo.lang] || 0) + 1));
-let langs = Object.entries(byLang).sort((a, b) => b[1] - a[1]);
-if (langs.length > 7) langs = [...langs.slice(0, 6), ['Other', langs.slice(6).reduce((a, [, n]) => a + n, 0)]];
-let offset = 0;
-card('languages', 280, 'Merged pull requests by project language', langs.map(([lang, n], i) => {
-  const pct = (n / prs.length) * 100;
-  const arc = `<circle cx="190" cy="160" r="80" fill="none" stroke="${COLORS[i]}" stroke-width="34" pathLength="100" ` +
-    `stroke-dasharray="${pct} ${100 - pct}" stroke-dashoffset="${-offset}" transform="rotate(-90 190 160)"/>`;
-  offset += pct;
-  return arc + rect(380, 72 + i * 27, 14, 14, COLORS[i]) + text(404, 84 + i * 27, lang, 15, '#c9d1d9') +
-    text(720, 84 + i * 27, `${n}  (${Math.round(pct)}%)`, 15, '#8b949e', 'text-anchor="end"');
-}).join('') + text(190, 168, prs.length, 26, '#f0f6fc', 'font-weight="700" text-anchor="middle"'));
-
-// Largest projects contributed to
-const top = list.slice(0, 8);
-card('projects', 70 + top.length * 34, 'Largest projects contributed to (GitHub stars)', top.map((r, i) => {
-  const y = 62 + i * 34, w = Math.max(4, Math.round((r.stars / top[0].stars) * 430));
-  return text(28, y + 15, r.name, 14, '#c9d1d9') + rect(340, y, w, 20, COLORS[i % 6]) +
-    text(350 + w, y + 15, `${fmt(r.stars)} \u00b7 ${r.prs.length} PR${r.prs.length > 1 ? 's' : ''}`, 13);
-}).join(''));
+  text(150 + i * 300, 68, n, 40, COLORS[i], 'font-weight="700" text-anchor="middle"') +
+  text(150 + i * 300, 100, label, 14, '#8b949e', 'text-anchor="middle"')).join(''));
 
 // Table of latest merged PR per project
 const table = ['| Project | Latest merged contribution | PRs |', '|---|---|:---:|',
-  ...list.slice(0, 12).map((r) => {
+  ...list.slice(0, 5).map((r) => {
     const p = [...r.prs].sort((a, b) => b.closed_at.localeCompare(a.closed_at))[0];
     return `| [${r.name}](https://github.com/${r.name}) | [${p.title.replace(/[|\[\]]/g, ' ')}](${p.html_url}) | ${r.prs.length} |`;
   }),
