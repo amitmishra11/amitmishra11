@@ -1,24 +1,24 @@
-name: Update merged PRs
+name: Build profile
 
 on:
   schedule:
     - cron: '0 3 * * *'
   workflow_dispatch:
   push:
-    paths: ['scripts/**']
+    paths: ['scripts/**', '.github/workflows/**']
 
 permissions:
   contents: write
 
 jobs:
-  update:
+  build:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: node scripts/update-merged-prs.mjs
+      - run: node scripts/build-profile.mjs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Commit changes
@@ -27,6 +27,6 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add README.md assets
           if ! git diff --staged --quiet; then
-            git commit -m "chore: refresh merged PR metrics"
+            git commit -m "chore: refresh profile metrics"
             git push
           fi
