@@ -1,1 +1,25 @@
-²ø1šYì
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Amit Mishra, software engineer working on software development and AI engineering">
+<style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.f{stroke-dasharray:6 18;animation:f linear infinite}@keyframes f{to{stroke-dashoffset:-240}}@media(prefers-reduced-motion:reduce){.f,.d{animation:none}.d{display:none}}</style>
+<rect width="1200" height="320" rx="16" fill="#0d1117"/>
+<path d="M700 70 C860 70 900 160 1040 160" fill="none" stroke="#58a6ff" stroke-opacity=".25" stroke-width="2"/>
+<path class="f" style="animation-duration:9.6s" d="M700 70 C860 70 900 160 1040 160" fill="none" stroke="#58a6ff" stroke-width="2"/>
+<circle class="d" r="5" fill="#58a6ff"><animateMotion dur="3.2s" repeatCount="indefinite" path="M700 70 C860 70 900 160 1040 160"/></circle>
+<circle cx="700" cy="70" r="7" fill="#0d1117" stroke="#58a6ff" stroke-width="2"/>
+<path d="M700 130 C860 130 900 160 1040 160" fill="none" stroke="#a371f7" stroke-opacity=".25" stroke-width="2"/>
+<path class="f" style="animation-duration:12.3s" d="M700 130 C860 130 900 160 1040 160" fill="none" stroke="#a371f7" stroke-width="2"/>
+<circle class="d" r="5" fill="#a371f7"><animateMotion dur="4.1s" repeatCount="indefinite" path="M700 130 C860 130 900 160 1040 160"/></circle>
+<circle cx="700" cy="130" r="7" fill="#0d1117" stroke="#a371f7" stroke-width="2"/>
+<path d="M700 190 C860 190 900 160 1040 160" fill="none" stroke="#3fb950" stroke-opacity=".25" stroke-width="2"/>
+<path class="f" style="animation-duration:10.8s" d="M700 190 C860 190 900 160 1040 160" fill="none" stroke="#3fb950" stroke-width="2"/>
+<circle class="d" r="5" fill="#3fb950"><animateMotion dur="3.6s" repeatCount="indefinite" path="M700 190 C860 190 900 160 1040 160"/></circle>
+<circle cx="700" cy="190" r="7" fill="#0d1117" stroke="#3fb950" stroke-width="2"/>
+<path d="M700 250 C860 250 900 160 1040 160" fill="none" stroke="#e3b341" stroke-opacity=".25" stroke-width="2"/>
+<path class="f" style="animation-duration:13.8s" d="M700 250 C860 250 900 160 1040 160" fill="none" stroke="#e3b341" stroke-width="2"/>
+<circle class="d" r="5" fill="#e3b341"><animateMotion dur="4.6s" repeatCount="indefinite" path="M700 250 C860 250 900 160 1040 160"/></circle>
+<circle cx="700" cy="250" r="7" fill="#0d1117" stroke="#e3b341" stroke-width="2"/>
+<circle cx="1040" cy="160" r="22" fill="#161b22" stroke="#c9d1d9" stroke-width="2"/><circle cx="1040" cy="160" r="7" fill="#c9d1d9"/>
+<path d="M1062 160H1150" stroke="#c9d1d9" stroke-opacity=".5" stroke-width="2"/>
+<text x="64" y="128" font-size="56" font-weight="700" fill="#f0f6fc">Amit Mishra</text>
+<text x="66" y="176" font-size="22" fill="#8b949e">Software Engineer @ Cisco Systems</text>
+<text x="66" y="222" font-size="18" fill="#58a6ff">software development &#183; AI engineering</text>
+</svg>
