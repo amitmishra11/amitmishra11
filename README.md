@@ -25,8 +25,18 @@ I’m a software engineer at **Cisco**, building event-driven backend platforms 
 
 <img src="assets/stats.svg" alt="Open-source headline numbers" width="100%"/>
 
-- **Competitive programming:** Global Rank 3 in Codigo ’24 and Rank 132 in a Google Farewell Round (2023).
-- **Hackathons:** Top 3 individual at Observe.ai.
+- **Two hackathon podium finishes:** Top 3 individual at the Observe.ai Hackathon, and runner-up among 50+ teams at Hackoverflow (Prastuti ’22).
+- **Competitive programming:**
+
+| Contest | Global rank |
+|---|:---:|
+| Codigo ’24 | **3** |
+| CodeStudio Weekend Contest 79 | **6** |
+| Google Farewell Round B (2023) | **132** |
+| CodeChef Starters 62 | **170** |
+| Google Farewell Round A (2023) | **278** |
+| Codeforces Round 865 (Div. 2) | **1004** |
+
 - **Side project:** [FleetLens](https://github.com/amitmishra11/fleetlens), observability for Spring Boot + Kafka services.
 
 ## Open-source highlights
