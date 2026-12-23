@@ -56,6 +56,8 @@ card('stats', 130, '', tiles.map(([n, label], i) =>
   text(150 + i * 300, 68, n, 40, COLORS[i], 'font-weight="700" text-anchor="middle"') +
   text(150 + i * 300, 100, label, 14, '#8b949e', 'text-anchor="middle"')).join(''));
 
+const now = new Date();
+
 // Table of latest merged PR per project
 const table = ['| Project | Latest merged contribution | PRs |', '|---|---|:---:|',
   ...list.slice(0, 5).map((r) => {
