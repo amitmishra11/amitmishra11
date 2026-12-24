@@ -66,6 +66,8 @@ I'm a **Software Development Engineer at Cisco** in Bengaluru. I build **product
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/>
   <img src="https://img.shields.io/badge/REST_APIs-334155?style=for-the-badge" alt="REST APIs"/>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"/>
 </p>
 
 <p>
@@ -75,6 +77,7 @@ I'm a **Software Development Engineer at Cisco** in Bengaluru. I build **product
   <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
   <img src="https://img.shields.io/badge/C-283593?style=for-the-badge&logo=c&logoColor=white" alt="C"/>
   <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge" alt="SQL"/>
 </p>
 
@@ -92,7 +95,7 @@ I'm a **Software Development Engineer at Cisco** in Bengaluru. I build **product
 | Project | What it does | Built with |
 |:---|:---|:---|
 | **[FleetLens](https://github.com/amitmishra11/fleetlens)** | One incident timeline for Spring Boot + Kafka fleets: schema drift, trace replay, heap and lag correlation, and config audit. Runs without Docker. | `Java` `Spring Boot` `Kafka` `React` |
-| **[Bharat Signal](https://github.com/amitmishra11/bharat-signal)** | Reliable open data for India: state power data from Grid-India reports and district-level weather data from ERA5 + ECMWF. | `Python` `SQLite` |
+| **[GridSignal](https://github.com/amitmishra11/gridsignal)** | Reliable power and weather data you can trace: GridPulse (state power from Grid-India reports) and SkyGrid (district weather from ERA5 + ECMWF runs) behind one FastAPI + React dashboard with a rule-based Q&A agent. | `Python` `FastAPI` `React` `SQLite` |
 | **[Portfolio](https://portfolio-ten-omega-9k226zwo2k.vercel.app/)** | My personal site: experience, projects, open source and achievements in one place. | `HTML` `CSS` `JavaScript` |
 
 ## Achievements
