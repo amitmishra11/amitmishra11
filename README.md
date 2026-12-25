@@ -125,7 +125,7 @@ Merged pull requests in other people's repositories, refreshed daily from the Gi
 | [rclone/rclone](https://github.com/rclone/rclone) · ★ 62k | [fs: fix negative offset when a suffix Range request exceeds object size](https://github.com/rclone/rclone/pull/9551) | 1 |
 | [directus/directus](https://github.com/directus/directus) · ★ 39k | [Fix TUS uploads not respecting FILES_MIME_TYPE_ALLOW_LIST](https://github.com/directus/directus/pull/27793) | 1 |
 | [nextcloud/server](https://github.com/nextcloud/server) · ★ 38k | [fix(files_sharing): reject custom share tokens longer than the db column](https://github.com/nextcloud/server/pull/61630) | 1 |
-| [go-task/task](https://github.com/go-task/task) · ★ 16k | [fix: don't mutate shared matrix AST when resolving `ref:` rows](https://github.com/go-task/task/pull/2894) | 1 |
+| [go-task/task](https://github.com/go-task/task) · ★ 17k | [fix: don't mutate shared matrix AST when resolving `ref:` rows](https://github.com/go-task/task/pull/2894) | 1 |
 | [shopspring/decimal](https://github.com/shopspring/decimal) · ★ 7.5k | [fix: normalize exponent in rounding functions and support negative precision in Truncate](https://github.com/shopspring/decimal/pull/426) | 1 |
 | [wger-project/wger](https://github.com/wger-project/wger) · ★ 7.5k | [Require POST for password reset and user (de)activation](https://github.com/wger-project/wger/pull/2415) | 1 |
 | [ory/dockertest](https://github.com/ory/dockertest) · ★ 4.5k | [build: restore BuildOptions.Version for selecting the builder](https://github.com/ory/dockertest/pull/667) | 1 |
@@ -138,7 +138,7 @@ Merged pull requests in other people's repositories, refreshed daily from the Gi
 
 | Project | Latest merged contribution | PRs |
 |---|---|:---:|
-| [videolabs/mirrorbits](https://github.com/videolabs/mirrorbits) · ★ 600 | [rpc: fix MatchMirror substring ambiguity for exact-match names](https://github.com/videolabs/mirrorbits/pull/227) | 1 |
+| [videolabs/mirrorbits](https://github.com/videolabs/mirrorbits) · ★ 599 | [rpc: fix MatchMirror substring ambiguity for exact-match names](https://github.com/videolabs/mirrorbits/pull/227) | 1 |
 | [opencast/opencast](https://github.com/opencast/opencast) · ★ 514 | [Fix POST /api/playlists returning 405 without a trailing path segment](https://github.com/opencast/opencast/pull/7745) | 1 |
 | [stub42/pytz](https://github.com/stub42/pytz) · ★ 402 | [Fix OverflowError in DstTzInfo.localize for dates at datetime extremes](https://github.com/stub42/pytz/pull/142) | 1 |
 | [DhanushNehru/breakout-game](https://github.com/DhanushNehru/breakout-game) · ★ 16 | [Code_of_Conduct.md added](https://github.com/DhanushNehru/breakout-game/pull/24) | 1 |
