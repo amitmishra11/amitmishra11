@@ -123,7 +123,7 @@ Merged pull requests in other people's repositories, refreshed daily from the Gi
 | Project | Latest merged contribution | PRs |
 |---|---|:---:|
 | [rclone/rclone](https://github.com/rclone/rclone) · ★ 62k | [fs: fix negative offset when a suffix Range request exceeds object size](https://github.com/rclone/rclone/pull/9551) | 1 |
-| [directus/directus](https://github.com/directus/directus) · ★ 39k | [Fix TUS uploads not respecting FILES_MIME_TYPE_ALLOW_LIST](https://github.com/directus/directus/pull/27793) | 1 |
+| [directus/directus](https://github.com/directus/directus) · ★ 40k | [Fix TUS uploads not respecting FILES_MIME_TYPE_ALLOW_LIST](https://github.com/directus/directus/pull/27793) | 1 |
 | [nextcloud/server](https://github.com/nextcloud/server) · ★ 38k | [fix(files_sharing): reject custom share tokens longer than the db column](https://github.com/nextcloud/server/pull/61630) | 1 |
 | [go-task/task](https://github.com/go-task/task) · ★ 17k | [fix: don't mutate shared matrix AST when resolving `ref:` rows](https://github.com/go-task/task/pull/2894) | 1 |
 | [shopspring/decimal](https://github.com/shopspring/decimal) · ★ 7.5k | [fix: normalize exponent in rounding functions and support negative precision in Truncate](https://github.com/shopspring/decimal/pull/426) | 1 |
