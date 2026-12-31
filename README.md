@@ -138,7 +138,7 @@ Merged pull requests in other people's repositories, refreshed daily from the Gi
 
 | Project | Latest merged contribution | PRs |
 |---|---|:---:|
-| [videolabs/mirrorbits](https://github.com/videolabs/mirrorbits) · ★ 600 | [rpc: fix MatchMirror substring ambiguity for exact-match names](https://github.com/videolabs/mirrorbits/pull/227) | 1 |
+| [videolabs/mirrorbits](https://github.com/videolabs/mirrorbits) · ★ 601 | [rpc: fix MatchMirror substring ambiguity for exact-match names](https://github.com/videolabs/mirrorbits/pull/227) | 1 |
 | [opencast/opencast](https://github.com/opencast/opencast) · ★ 515 | [Fix POST /api/playlists returning 405 without a trailing path segment](https://github.com/opencast/opencast/pull/7745) | 1 |
 | [stub42/pytz](https://github.com/stub42/pytz) · ★ 401 | [Fix OverflowError in DstTzInfo.localize for dates at datetime extremes](https://github.com/stub42/pytz/pull/142) | 1 |
 | [DhanushNehru/breakout-game](https://github.com/DhanushNehru/breakout-game) · ★ 16 | [Code_of_Conduct.md added](https://github.com/DhanushNehru/breakout-game/pull/24) | 1 |
